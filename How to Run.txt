@@ -1,0 +1,14 @@
+How to run the Model?
+
+Following were the steps to follow:
+
+Step 1: Install Jupyter Noterbook in your device.
+Step 2: Open CMD/Terminal in the following location where the file is saved.
+Step 3: Give command to Terminal " python -m notebook"
+Step 4: The Browser tab will get open in your device.
+Step 5: Open the "analysis" file in the Notebook
+Step 6: After opening file press "Shift + Enter" in the Notebook.
+Step 7: Scroll down the Page to see the Output.
+Step 8: Check the Charts Folder in the Main Folder the '.png' file is saved or not same as out.
+Step 9: If the Images are saved successfully then your model works perfectly.
+Step 10: If the Images are not saved please recheck the Steps. 
